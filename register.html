@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | YS International</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1 style="margin: 0;">YS International Registration</h1>
+        <nav>
+            <a href="home.html" style="color: white; margin-right: 20px; text-decoration: none;">Home</a>
+            <a href="index.html" class="logout-btn" style="background-color: #007bff;">Login</a>
+        </nav>
+    </header>
+
+    <div class="register-container">
+        <div class="form-box" style="width: 100%; max-width: 600px; border-top: 5px solid #28a745;">
+            <h2>✍ New Member Signup</h2>
+            <form action="/submit-registration" method="POST">
+                
+                <div class="form-section">
+                    <h3 style="color: #28a745; border-bottom: 2px solid #eee; padding-bottom: 10px;">Personal Information</h3>
+                    <div class="input-group">
+                        <label for="full-name">Full Name (as per ID)</label>
+                        <input type="text" id="full-name" name="full_name" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="phone">Mobile Number</label>
+                        <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required>
+                    </div>
+                </div>
+                
+                <div class="form-section">
+                    <h3 style="color: #28a745; border-bottom: 2px solid #eee; padding-bottom: 10px;">Sponsor & Placement Details</h3>
+                    <div class="input-group">
+                        <label for="sponsor-id">Sponsor ID <small>(Your upline member ID)</small></label>
+                        <input type="text" id="sponsor-id" name="sponsor_id" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="placement-side">Placement Side (Binary Plan)</label>
+                        <select id="placement-side" name="placement_side" required>
+                            <option value="">-- Select Placement --</option>
+                            <option value="left">Left Side</option>
+                            <option value="right">Right Side</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3 style="color: #28a745; border-bottom: 2px solid #eee; padding-bottom: 10px;">Set Login Credentials</h3>
+                    <div class="input-group">
+                        <label for="desired-id">Desired Member ID / Username</label>
+                        <input type="text" id="desired-id" name="desired_id" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="password">Set Password</label>
+                        <input type="password" id="password" name="password" minlength="6" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="confirm-password">Confirm Password</label>
+                        <input type="password" id="confirm-password" name="confirm_password" minlength="6" required>
+                    </div>
+                </div>
+                
+                <div class="input-group">
+                    <input type="checkbox" id="terms" name="terms" required style="width: auto;">
+                    <label for="terms" style="display: inline; margin-left: 10px; font-weight: normal;">I agree to the <a href="#">Terms & Conditions</a>.</label>
+                </div>
+
+                <button type="submit" class="member-btn" style="background-color: #28a745;">Register Now</button>
+                
+                <p style="text-align: center; margin-top: 15px;">Already a member? <a href="index.html">Login here</a></p>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2025 YS International. Empowering Your Future.</p>
+    </footer>
+
+</body>
+</html>

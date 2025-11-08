@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YS International - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1 style="margin: 0;">YS International</h1>
+        <nav>
+            <a href="home.html" style="color: white; margin-right: 20px; text-decoration: none;">Home</a>
+            <a href="register.html" class="logout-btn" style="background-color: #28a745;">Register</a>
+        </nav>
+    </header>
+
+    <div class="login-container">
+        <div class="form-box member-form">
+            <h2>👤 Member Login</h2>
+            <form action="dashboard.html" method="GET">
+                <div class="input-group">
+                    <label for="member-id">Member ID</label>
+                    <input type="text" id="member-id" name="member_id" required>
+                </div>
+                <div class="input-group">
+                    <label for="member-password">Password</label>
+                    <input type="password" id="member-password" name="member_password" required>
+                </div>
+                <button type="submit" class="member-btn">Login</button>
+            </form>
+            <p style="text-align: center; margin-top: 15px;">New member? <a href="register.html">Register here</a></p>
+        </div>
+
+        <div class="form-box admin-form">
+            <h2>⚙ Admin Login</h2>
+            <form action="/admin-dashboard" method="POST">
+                <div class="input-group">
+                    <label for="admin-id">Admin Username</label>
+                    <input type="text" id="admin-id" name="admin_id" required>
+                </div>
+                <div class="input-group">
+                    <label for="admin-password">Admin Password</label>
+                    <input type="password" id="admin-password" name="admin_password" required>
+                </div>
+                <button type="submit" class="admin-btn">Admin Login</button>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2025 YS International. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

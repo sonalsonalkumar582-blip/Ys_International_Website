@@ -1,0 +1,335 @@
+/* Basic Reset */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7fa; /* Light background */
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Header Styling (Used across all pages) */
+.header {
+    background-color: #004d99; /* Deep Blue - Corporate color */
+    color: white;
+    padding: 20px 40px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+.header p {
+    margin: 5px 0 0;
+    font-size: 1.1em;
+    font-weight: 300;
+}
+
+.header nav {
+    display: flex;
+    align-items: center;
+}
+
+/* Common Form Box Styling (Used in Login/Register) */
+.login-container, .register-container {
+    padding: 60px 20px;
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.form-box {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    width: 350px;
+    margin: 0 20px;
+    border-top: 5px solid #007bff;
+}
+
+.admin-form {
+    border-top: 5px solid #28a745;
+}
+
+.form-box h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 1.8em;
+}
+
+/* Input Group Styling */
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #555;
+}
+
+.input-group input, .input-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 1em;
+}
+
+/* Button Styling */
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-weight: bold;
+}
+
+.member-btn {
+    background-color: #007bff; /* Bright Blue */
+}
+
+.member-btn:hover {
+    background-color: #0056b3;
+}
+
+.admin-btn {
+    background-color: #28a745; /* Success Green */
+}
+
+.admin-btn:hover {
+    background-color: #1e7e34;
+}
+
+/* Logout Button in Header */
+.logout-btn {
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    color: white !important;
+}
+
+/* Footer Styling */
+.footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #eee;
+    color: #666;
+    margin-top: auto;
+}
+
+/* --- Dashboard Specific Styles --- */
+
+/* Dashboard Layout */
+.main-layout {
+    display: flex;
+    flex-grow: 1;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* Sidebar Styling */
+.sidebar {
+    width: 250px;
+    background-color: #ffffff;
+    padding: 20px;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.05);
+}
+
+.profile-info {
+    text-align: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+    margin-bottom: 20px;
+}
+
+.profile-pic {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+    border: 3px solid #007bff;
+}
+
+.nav-menu a {
+    display: block;
+    padding: 12px 15px;
+    text-decoration: none;
+    color: #555;
+    border-radius: 4px;
+    margin-bottom: 5px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+    background-color: #e6f0ff;
+    color: #007bff;
+    font-weight: bold;
+}
+
+/* Main Content Area */
+.content {
+    flex-grow: 1;
+    padding: 30px;
+    background-color: #f4f7fa;
+}
+
+/* Info Cards & Stats */
+.info-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    margin-bottom: 30px;
+}
+
+.personal-info {
+    border-left: 5px solid #004d99;
+}
+
+.growth-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.stat-card {
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    background-color: white;
+    transition: transform 0.3s;
+    border-bottom: 4px solid #eee;
+}
+
+.stat-card.blue { border-color: #007bff; }
+.stat-card.green { border-color: #28a745; }
+.stat-card.orange { border-color: #ffc107; }
+.stat-card.red { border-color: #dc3545; }
+.stat-card.purple { border-color: #6f42c1; }
+
+.full-width {
+    grid-column: 1 / -1;
+    text-align: left;
+}
+
+/* --- Home Page Specific Styles --- */
+.hero-section {
+    background: linear-gradient(rgba(0, 77, 153, 0.8), rgba(0, 77, 153, 0.8)), url('');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero-section h2 {
+    font-size: 3em;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.cta-buttons a {
+    padding: 15px 30px;
+    margin: 0 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em;
+    transition: background-color 0.3s, transform 0.2s;
+    display: inline-block;
+}
+
+.cta-register {
+    background-color: #28a745;
+    color: white;
+}
+
+.cta-login {
+    background-color: #007bff;
+    color: white;
+    border: 2px solid white;
+}
+
+.features-section {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #fff;
+}
+
+.features-section h3 {
+    font-size: 2em;
+    color: #004d99;
+    margin-bottom: 40px;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.feature-box {
+    padding: 20px;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    text-align: left;
+}
+
+.feature-box h4 {
+    color: #28a745;
+    font-size: 1.4em;
+    margin-top: 10px;
+}
+/* --- Responsive Adjustments (Place at the end) --- */
+@media (max-width: 800px) {
+    .login-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .form-box {
+        width: 90%;
+        max-width: 400px;
+        margin-bottom: 20px;
+    }
+    .main-layout {
+        flex-direction: column;
+    }
+    .sidebar {
+        width: 100%;
+        box-shadow: none;
+        border-bottom: 1px solid #eee;
+    }
+    .content {
+        padding: 20px;
+    }
+}
